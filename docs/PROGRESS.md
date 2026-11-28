@@ -2,6 +2,7 @@
 
 ## Thẻ dự án (đọc phần này trước; HUB .110, andy 28/11/2026)
 - Mục tiêu: 3D Car Run: game đua xe miền Tây (Three.js, TypeScript, Vite), bản H5 + gói native TikTok; layout desktop / tablet trên nhánh desk-gama.
+- Máy (29/11/2026): nay ở VM DEV2-97 (192.168.6.72) `~/projects/3d-car-run`, thread Clo VT `DEV2-97-3d-car-run`; bản Windows .110 giữ nguyên làm bản cũ. Lịch sử: docs/HISTORY-BEFORE-DEV2-97.md.
 - Trạng thái (28/11/2026): nhánh desk-gama, commit mới nhất 29/10, cây sạch. Bản v4 ở repo 3d-car-run-v4.
 - AI Flow (andy 29/11): thread chính Clo VT điều phối, không tự code; Code + Review = Clo Mua (dự phòng Clo VT), Graphic = Coco Andy (dự phòng Coco by); giao bằng hostslots.py dispatch (vai hiện tại: `hostslots.py show <dir>`).
 - File quan trọng: AGENTS.md, README.md, docs/PROGRESS.md.
