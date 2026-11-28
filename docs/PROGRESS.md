@@ -1,5 +1,13 @@
 # Progress log — 3D Car Run (entries before v1.0.0 are the Sky Roadster history)
 
+## Thẻ dự án (đọc phần này trước; HUB .110, andy 28/11/2026)
+- Mục tiêu: 3D Car Run v4: game đua xe miền Tây (Three.js, TypeScript, Vite), bản H5 + gói native TikTok.
+- Trạng thái (28/11/2026): nhánh v4.0, commit mới nhất 29/10, cây sạch.
+- AI Flow: Clo Andy điều phối, không tự code; Code / Review / Graphic giao bằng hostslots.py dispatch (vai hiện tại: `hostslots.py show <dir>`; mặc định Clo VT / Clo VT / Coco Andy, dự phòng Clo Mua / Coco by).
+- File quan trọng: AGENTS.md, README.md, docs/PROGRESS.md.
+- Việc tiếp theo: xem mục mới nhất bên dưới.
+- Cập nhật thẻ này ở mỗi mốc (viết lại, không dán log). Bên dưới là nhật ký cũ, chỉ đọc khi cần.
+
 Newest entry on top. Every AI session adds a short entry: what was done, what is unfinished, what's next.
 
 ---
