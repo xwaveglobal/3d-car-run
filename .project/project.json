@@ -1,0 +1,19 @@
+{
+  "name": "3d-car-run",
+  "title": "3d-car-run",
+  "kind": "app",
+  "created": "2026-12-02T15:51:03+0700",
+  "created_by": "auto",
+  "threads": [],
+  "linked": [
+    {
+      "tk": "TK1",
+      "cfg": "",
+      "sid": "42209d9d-a042-5bc8-b508-5832272a2b05",
+      "name": null,
+      "by": "auto",
+      "at": "2026-12-02T15:51:03+0700",
+      "why": "thư mục (sổ dự án mới)"
+    }
+  ]
+}

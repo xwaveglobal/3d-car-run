@@ -14,3 +14,16 @@ dist-web/
 # HS pack output (zip to upload)
 *-tiktok.zip
 *-android.zip
+
+# reference/feedback media never goes to git (auto-deleted after 10 days)
+refs/*
+!refs/.keep
+!refs/index.json
+!refs/*.youtube.md
+feedback/*
+!feedback/.keep
+!feedback/index.json
+
+# test videos stay out of git (big; the guide shows them from the VM copy)
+pipeline/**/video-*/
+pipeline/**/*.webm
